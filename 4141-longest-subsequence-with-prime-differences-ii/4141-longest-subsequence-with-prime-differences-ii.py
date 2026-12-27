@@ -1,0 +1,27 @@
+class Solution:
+    def longestGoodSubsequence(self, nums: list[int]) -> int:
+        n= len(nums)
+
+        if n==0:
+            return 0
+        max_diff=max(nums)-min(nums)
+
+        is_prime=[True]*(max_diff+1)
+        is_prime[0]=False
+        
+        if max_diff>=1:
+            is_prime[1]=False
+        for i in range(2,int(max_diff**0.5)+1):
+            if is_prime[i]:
+                for j in range(i*i,max_diff+1,i):
+                    is_prime[j]=False
+        dp=[1]*n
+        ans=1
+        for i in range(n):
+            for j in range(i):
+                diff=abs(nums[i]-nums[j])
+                if is_prime[diff]:
+                    dp[i]=max(dp[i],dp[j]+1)
+            ans=max(ans,dp[i])
+        return ans
+         
