@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/arifbasha559/Leetcode-problems/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/arifbasha559/Leetcode-problems/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/arifbasha559/Leetcode-problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/arifbasha559/Leetcode-problems/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/arifbasha559/Leetcode-problems/tree/master/0238-product-of-array-except-self) |
 | [0287-find-the-duplicate-number](https://github.com/arifbasha559/Leetcode-problems/tree/master/0287-find-the-duplicate-number) |
 | [0334-increasing-triplet-subsequence](https://github.com/arifbasha559/Leetcode-problems/tree/master/0334-increasing-triplet-subsequence) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/arifbasha559/Leetcode-problems/tree/master/0076-minimum-window-substring) |
 | [0141-linked-list-cycle](https://github.com/arifbasha559/Leetcode-problems/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/arifbasha559/Leetcode-problems/tree/master/0142-linked-list-cycle-ii) |
+| [0169-majority-element](https://github.com/arifbasha559/Leetcode-problems/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/arifbasha559/Leetcode-problems/tree/master/0202-happy-number) |
 | [0383-ransom-note](https://github.com/arifbasha559/Leetcode-problems/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/arifbasha559/Leetcode-problems/tree/master/0387-first-unique-character-in-a-string) |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/arifbasha559/Leetcode-problems/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/arifbasha559/Leetcode-problems/tree/master/0169-majority-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -169,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/arifbasha559/Leetcode-problems/tree/master/0056-merge-intervals) |
+| [0169-majority-element](https://github.com/arifbasha559/Leetcode-problems/tree/master/0169-majority-element) |
 ## Quicksort
 |  |
 | ------- |
@@ -194,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/arifbasha559/Leetcode-problems/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/arifbasha559/Leetcode-problems/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/arifbasha559/Leetcode-problems/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/arifbasha559/Leetcode-problems/tree/master/1189-maximum-number-of-balloons) |
@@ -213,4 +218,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/arifbasha559/Leetcode-problems/tree/master/3894-traffic-signal-color) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/arifbasha559/Leetcode-problems/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
