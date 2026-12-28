@@ -1,5 +1,5 @@
 # Write your MySQL query statement below
-select customer_id , COUNT(*) as count_no_trans 
+select customer_id , COUNT(v.visit_id) as count_no_trans 
 from Visits as v 
 left join Transactions as t 
 ON v.visit_id = t.visit_id
